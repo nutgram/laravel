@@ -2,6 +2,14 @@
 
 All notable changes to `nutgram/laravel` will be documented in this file.
 
+## 2.0.0 - 2026-12-01
+
+### What's Changed
+
+* [2.0] Nutgram 5.0 by @Lukasss93 in https://github.com/nutgram/laravel/pull/32
+
+**Full Changelog**: https://github.com/nutgram/laravel/compare/1.8.0...2.0.0
+
 ## 1.8.0 - 2026-11-20
 
 ### What's Changed
